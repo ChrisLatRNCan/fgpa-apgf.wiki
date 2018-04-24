@@ -133,7 +133,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->appBar:_**sideMenu**_
+>### [ui:appBar:_**sideMenu**_](#ui--appbar)
 >>Shows the side menu button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -142,7 +142,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->appBar:_**geoSearch**_
+>### [ui:appBar:_**geoSearch**_](#ui--appbar)
 >>Shows the geosearch button in the main app toolbar. The button will be hidden if geosearch component is disabled or no search service URLs are provided.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -151,7 +151,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->appBar:_**basemap**_
+>### [ui:appBar:_**basemap**_](#ui--appbar)
 >>Shows the basemap selector button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -160,7 +160,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->appBar:_**layers**_
+>### [ui:appBar:_**layers**_](#ui--appbar)
 >> Shows the layers button in the main app toolbar.
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -178,7 +178,7 @@ User Interface configuration
 
 [:arrow_up: back to UI](#ui-json-tree)
 
->ui:navBar:_**extra**_
+>### [ui:navBar:_**extra**_](#ui--navbar)
 >>Set visible navigation bar buttons. Possible values: _**"geoLocator", "home", "basemap", "help", "fullscreen", "geoSearch", "sideMenu", "layers"**_
 
 | Type | Default value | Example | Author section | Advance | Required |
@@ -704,6 +704,27 @@ The application bar could be found at the bottom right corner of the viewer.
 ![navBar](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-navBar.PNG)
 
 [back to navBar](#uinavbar)
+
+>## **ui : sideMenu**
+
+The sidemenu can be accessed through ![sideMenu](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-sidemenu-button.PNG) button.
+
+This code snippet will generate a sidemenu containing four categories with a title and a logo at the top. A custom logo can be defined [here](#uilogourl) and a custom title [here](#uititle).
+
+```js
+    "ui"{
+        ...,
+        "sideMenu": {
+            "logo": true,
+            "items": [["layers", "basemap"], ["fullscreen", "export", "share", "touch", "help", "about"], ["language"], ["plugins"]]
+        },
+        ...
+    }
+```
+
+![sideMenu](https://github.com/ChrisLatRNCan/fgpa-apgf/blob/8-schemaDoc/wiki/images/ui-sidemenu-config.PNG)
+
+[back to sideMenu](#uisidemenu)
 
 >## **services : proxyUrl**
 
